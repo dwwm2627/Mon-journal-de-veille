@@ -10,3 +10,5 @@
 - **Ce que j'ai appris** : deux ou trois phrases, avec vos mots.
 - **Pourquoi c'est utile pour un développeur web** : une phrase.
 - **Ce que je vais faire ou vérifier** : une action concrète (réglage, habitude, lecture).
+
+TEST du clonage
